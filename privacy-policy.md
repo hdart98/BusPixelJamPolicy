@@ -12,6 +12,7 @@ Bus Pixel Jam is a mobile game developed and published by **hudigame**. This pol
 - **Technical and device data:** Our service providers may process app installation identifiers, the advertising identifier, device model, operating system, language, app version, network information, and IP address. An approximate region may be derived from the IP address.
 - **Crash and performance data:** Firebase Crashlytics receives crash reports, including the state of the app, the device model, and the operating system version.
 - **Install source:** On Android, the game reads the Google Play install referrer, which tells us which link or campaign led to the installation.
+- **Install and revenue measurement:** ByteBrew receives the install source, session information, device and advertising identifiers, revenue from advertisements shown, and purchase records including the Google Play receipt, so that we can see which campaigns bring players to the game.
 - **Purchase data:** Purchases are processed by Google Play. We receive the product, price, and transaction confirmation, not your payment card details.
 - **Feedback sent in the game:** If you use the feedback form, we receive your message and rating together with your device model, level, app version, and total amount spent in the game. Please do not include personal or sensitive information.
 - **Support messages:** If you email us, we receive your email address and the information you choose to include.
@@ -23,6 +24,7 @@ The game does not request access to your contacts, private messages, photos, mic
 - To save your progress and preferences.
 - To understand level difficulty, fix problems, and improve the game.
 - To change game settings remotely through Firebase Remote Config.
+- To measure which campaigns bring players and the revenue they generate.
 - To show advertisements, limit how often they appear, measure them, and prevent fraud.
 - To deliver and restore purchases.
 - To answer feedback and support requests.
@@ -34,6 +36,7 @@ Reminders such as "your daily gift is ready" are scheduled on your device. They 
 | Provider | Used for | More information |
 |---|---|---|
 | Google Firebase (Analytics, Crashlytics, Remote Config) | Usage statistics, crash reports, game settings | [Firebase privacy](https://firebase.google.com/support/privacy) |
+| ByteBrew | Install source, usage and revenue measurement | [ByteBrew privacy policy](https://docs.bytebrew.io/BBSettings/privacypolicy) |
 | Google AdMob | Advertising and privacy choices | [How Google uses data](https://policies.google.com/technologies/partner-sites) |
 | Unity LevelPlay (ironSource) and Unity Ads | Advertising | [Unity privacy policy](https://unity.com/legal/privacy-policy) |
 | Google Play | Purchases, install source, in-app reviews | [Google Privacy Policy](https://policies.google.com/privacy) |
@@ -45,7 +48,7 @@ These providers process information under their own terms and privacy policies. 
 
 The game may show advertisements supplied by the advertising providers above. They may use the advertising identifier and similar data to show, limit, and measure advertisements, and, where permitted, to personalize them.
 
-In the European Economic Area, the United Kingdom, and Switzerland, the game asks for your choice before advertising and analytics start. Where required, you can change that choice later in **Settings > Privacy Choices**.
+In the European Economic Area, the United Kingdom, and Switzerland, the game asks for your choice before advertising, analytics, and install measurement start. Where required, you can change that choice later in **Settings > Privacy Choices**.
 
 The game offers optional in-app purchases through Google Play.
 
